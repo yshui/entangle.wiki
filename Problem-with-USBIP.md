@@ -5,3 +5,4 @@ There's already a more general solution exists for device forwarding, USB/IP. Ho
 3) Race conditions when attaching/detaching multiple devices at the same time.
 4) Exclusive. Device cannot be used when it's bound to USB/IP.
 5) No authentication/encryption. Anyone one the network can grab/eavesdrop on the USB device.
+6) Based on TCP. TCP is a poor fit for input devices, but because USB/IP has to support general USB devices, it has to use TCP to have the same level of data loss guarantee as USB.
